@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-twitter-x-followers-following-scraper",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Scrape followers and following lists of any public Twitter (X.com) account by username, user ID or profile URL. Get full profiles with follower counts, websites and emails from bios. Filter by followers, verified, email or website before you pay. No login needed.",
 	"keywords": [
 		"n8n-community-node-package",
